@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://ragnos.build"><img src="https://img.shields.io/badge/ragnos.build-Sitio_oficial-dc2626?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://github.com/sponsors/cgarciagl"><img src="https://img.shields.io/badge/GitHub_Sponsors-Apoyar-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/carlos-garc%C3%ADa-trujillo-68a4a425"><img src="https://img.shields.io/badge/LinkedIn-Carlos_García_Trujillo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://x.com/cgarciagl"><img src="https://img.shields.io/badge/X-@cgarciagl-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
   <a href="https://leanpub.com/u/cgarciagl"><img src="https://img.shields.io/badge/Leanpub-Autor-222?style=for-the-badge&logo=leanpub&logoColor=white" /></a>
@@ -76,12 +77,20 @@ PHP  Rust  Tauri  Python  TypeScript  SQL  JavaScript  MariaDB/MySQL
   </picture>
 </p>
 
+### 💖 Apoya mi trabajo
+
+Si **Ragnos**, **PyroStudio** o **Escriba** te resultan útiles, puedes apoyar su desarrollo continuo a través de GitHub Sponsors.
+
+<p>
+  <a href="https://github.com/sponsors/cgarciagl"><img src="https://img.shields.io/badge/Patrocinar_en-GitHub_Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" /></a>
+</p>
+
 <details>
 <summary>🇬🇧 <b>English</b></summary>
 
 Software engineer at Universidad Veracruzana (Mexico), M.Sc. in Software Engineering.
 I build **Ragnos**, a PHP framework for business apps, **PyroStudio**, a MariaDB/MySQL desktop client, and **Escriba**, an AI writing assistant for Windows and macOS.
-Author of *Ragnos From Zero to Pro* on Leanpub. Website: [ragnos.build](https://ragnos.build)
+Author of *Ragnos From Zero to Pro* on Leanpub. Website: [ragnos.build](https://ragnos.build) · Support my work via [GitHub Sponsors](https://github.com/sponsors/cgarciagl).
 </details>
 
 <p align="center">
