@@ -48,9 +48,9 @@ PHP  Rust  Tauri  Python  TypeScript  SQL  JavaScript  MariaDB/MySQL
 <!-- RELEASES:START -->
 | Proyecto | Versión | Fecha | |
 |---|---|---|---|
-| **Ragnos** | `v1.0.2` | 2026-11-04 | [Ver notas](https://github.com/cgarciagl/Ragnos/releases/tag/v1.0.2) |
+| **Ragnos** | `v1.1.0` | 2026-12-04 | [Ver notas](https://github.com/cgarciagl/Ragnos/releases/tag/v1.1.0) |
 | **PyroStudio** | `v1.5.0` | 2026-11-29 | [Ver notas](https://github.com/cgarciagl/PyroStudio/releases/tag/v1.5.0) |
-| **escriba** | `v1.6.0` | 2026-12-03 | [Ver notas](https://github.com/cgarciagl/escriba/releases/tag/v1.6.0) |
+| **escriba** | `v1.7.0` | 2026-12-04 | [Ver notas](https://github.com/cgarciagl/escriba/releases/tag/v1.7.0) |
 <!-- RELEASES:END -->
 
 ### 📚 Publicación técnica
