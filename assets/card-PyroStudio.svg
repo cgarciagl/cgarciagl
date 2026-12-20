@@ -3,7 +3,7 @@
   <g font-family="Segoe UI, Ubuntu, sans-serif">
     <text x="20" y="35" font-size="18" font-weight="600" fill="#dc2626">📦 PyroStudio</text>
     <text x="20" y="62" font-size="13" fill="#c9d1d9">🔥 Native, Ultralight, High-Performance Client for Maria</text>
-    <text x="20" y="80" font-size="13" fill="#c9d1d9">DB, MySQL, PostgreSQL, Oracle &amp; SQLite</text>
+    <text x="20" y="80" font-size="13" fill="#c9d1d9">DB, MySQL, PostgreSQL, Oracle, FirebirdSql &amp; SQLite</text>
     <circle cx="26" cy="106" r="6" fill="#dc2626"/>
     <text x="38" y="111" font-size="13" fill="#8b949e">Rust</text>
     <text x="170" y="111" font-size="13" fill="#8b949e">★ 0</text>
